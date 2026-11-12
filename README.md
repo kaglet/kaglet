@@ -13,23 +13,14 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-## About Me 😄
-Formal Education: Honours ComSci Student. 
+## About Me 🫈
 
-Subfield Aim: ML/Deep Learning Researcher and Engineer.
-
-See my [LinkedIn](https://www.linkedin.com/in/kago-motlhabane-3729b72a1/?profileFormEntryPoint=GUIDANCE_CARD). 
+Honours ComSci Student. Subfield Aim: ML/Deep Learning Engineer/Researcher (with Software Engineering capacity).
 
 ## Currently working on formally 🛠️
 
-My first go at formal research has a theoretical, and practical focus on: 
+- [Visualising Gradient Correlations of Adam and Muon In Neural Network Layers](https://github.com/kaglet/Muon_Adam_First_Order_Gradient_Trajectories). This was my year-long (2026) academic study using open source datasets. Not only theoretical, but combines practical skills in arranging deep learning experiments/benchmarks to be reproducible, and modular in program design.
 
-- Efficient, modular benchmark and config assembly over: Deep learning architectures, candidate optimisers, datasets. Study is over inductive learning biases and search trajectory properties that explain certain behaviours. 
-- My documenting of the mathematical and geometrically visualised knowledge over linear and non-linear algebra gained. 
+## Informally working on 💭
 
-To be open sourced once complete for reproducibility.  
-
-## Current projects of interest 🌱 
- [Modula](https://github.com/modula-systems/modula), related to my research, as the next stage. Next goal is to learn about it more and perhaps contribute. 
-
-* To be updated *
+**To be updated**
