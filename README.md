@@ -17,10 +17,18 @@ Here are some ideas to get you started:
 
 Honours ComSci Student. Subfield Aim: ML/Deep Learning Engineer/Researcher (with Software Engineering capacity).
 
-## Currently working on formally 🛠️
+## Highlights 🛠️
 
-- [Visualising Gradient Correlations of Adam and Muon In Neural Network Layers](https://github.com/kaglet/Muon_Adam_First_Order_Gradient_Trajectories). This was my year-long (2026) academic study using open source datasets. Not only theoretical, but combines practical skills in arranging deep learning experiments/benchmarks to be reproducible, and modular in program design.
+- (2026) [Visualising Gradient Correlations of Adam and Muon In Neural Network Layers](https://github.com/kaglet/Muon_Adam_First_Order_Gradient_Trajectories). Scientific study using open source datasets: modular, configurable, replicable. Benchmarks Adam and Muon optimisers over RNNs and CNNs under typical and novel gradient tracking methodology, globally and per layer. Results uncover the most dramatic loss and accuracy reductions occur overall under oscillatory gradients even with temporary loss spikes. This occurs under Muon while Adam only steadily minimises loss under gradient stability. This extends existing research with novel contributions.
 
-## Informally working on 💭
+## Working on (Commitments) 💭
 
-**To be updated**
+- [Manim Community](https://github.com/ManimCommunity/manim). Learning about mathematical/scientific animations to teach myself certain intuitions I've had, or contribute to visualizing those of other researchers I'm into in their papers.  Interested in similar volunteer/open sourced projects around creative, accessible yet accurate scientific publishing such as [Distil](https://distill.pub/about/) and [Quarto](https://quarto.org/) (already used in my 2026 research but not yet(!) contributed back to).
+- Exploring RAG + GraphRAG, and Evolutionary approaches to DNNs e.g. via scientific papers with repos I fork here.
+
+## Worked on (Publicly available)
+
+- Educational Web Tool (Novel, Seamless, Tree Learning): [B-Trees Tool](https://github.com/kaglet/B-Trees-Tool)
+- 3D Browser Game: ["The Witness" Inspired Puzzler](https://github.com/kaglet/cgv_project)
+- Community based quiz app for mobile (iPhone and Android): [Kwiz](https://github.com/kaglet/kwiz_app)
+- Mini-projects from some of [The Odin Project](https://www.theodinproject.com/)'s full stack web course: [Dashboard Portal](https://github.com/kaglet/admin_dashboard)
