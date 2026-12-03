@@ -19,7 +19,7 @@ Honours ComSci Student. Subfield Aim: ML/Deep Learning Engineer/Researcher (with
 
 ## Highlights 🛠️
 
-- (2026) [Visualising Gradient Correlations of Adam and Muon In Neural Network Layers](https://github.com/kaglet/Muon_Adam_First_Order_Gradient_Trajectories). Scientific study using open source datasets: modular, configurable, replicable. Benchmarks Adam and Muon optimisers over RNNs and CNNs under typical and novel gradient tracking methodology, globally and per layer. Results uncover the most dramatic loss and accuracy reductions occur overall under oscillatory gradients even with temporary loss spikes. This occurs under Muon while Adam only steadily minimises loss under gradient stability. This extends existing research with novel contributions.
+- (2026) [Visualising Gradient Correlations of Adam and Muon In Neural Network Layers](). Scientific study using open source datasets: modular, configurable, replicable. Benchmarks Adam and Muon optimisers over RNNs and CNNs under typical and novel gradient tracking methodology, globally and per layer. Results uncover the most dramatic loss and accuracy reductions occur overall under oscillatory gradients even with temporary loss spikes. This occurs under Muon while Adam only steadily minimises loss under gradient stability. This extends existing research with novel contributions.
 
 ## Working on (Commitments) 💭
 
